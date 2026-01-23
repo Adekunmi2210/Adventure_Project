@@ -11,6 +11,9 @@ It is designed for executive-level reporting with interactive navigation and dri
 - Compare actual performance against defined targets
 
 
+## Data Used
+<a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/AdventureWorks%2BRaw%2BData.zip"> Files</a>
+
 ## Key KPIs
 - Total Revenue
 - Total Profit
@@ -22,11 +25,11 @@ It is designed for executive-level reporting with interactive navigation and dri
 - Executive Dashboard – high-level KPIs, category performance, monthly trends
 - <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201634.png">Executive Dashboard</a>
 - Customer Dashboard – customer segmentation, revenue per customer, top customers
-- <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201703.png"> Customer Dashboard</a>
+- <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201955.png"> Customer Dashboard</a>
 - Product Dashboard (Drill-Through) – product performance vs targets, trend analysis
 - <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20202234.png"> Product Dashboard</a>
 - Territory Map Dashboard – geographic sales performance
-- - <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201703.png"> Map Dashboard</a>
+- <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201703.png"> Map Dashboard</a>
 # Features
 - Star-schema data model
 - Drill-through navigation
