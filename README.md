@@ -3,17 +3,22 @@
 Overview
 The Adventure Project is an end-to-end Power BI Business Intelligence solution analysing sales, profit, orders, returns, customers, products, and territories from 2020–2022.
 It is designed for executive-level reporting with interactive navigation and drill-through analysis.
-Business Objectives
+
+##Business Objectives
 -Monitor overall business performance using key KPIs
 -Identify top-performing and underperforming products
 -Analyse customer behaviour and revenue contribution
 -Track return trends and operational performance
 -Compare actual performance against defined targets
+
+
 ##Key KPIs
 -Total Revenue
 -Total Profit
 -Total Orders
 -Return Rate (%)
+
+
 ##Dashboards Included
 -Executive Dashboard – high-level KPIs, category performance, monthly trends
 -Customer Dashboard – customer segmentation, revenue per customer, top customers
