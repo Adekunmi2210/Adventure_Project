@@ -38,6 +38,8 @@ It is designed for executive-level reporting with interactive navigation and dri
 - Time-intelligence analysis
 - Interactive filters and slicers
 
+## Completed Project
+<a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Adventure%20project.pbix"> Project<a/>
 
 ## Tools Used
 - Power BI
