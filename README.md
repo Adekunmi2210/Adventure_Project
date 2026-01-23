@@ -24,7 +24,9 @@ It is designed for executive-level reporting with interactive navigation and dri
 - Customer Dashboard – customer segmentation, revenue per customer, top customers
 - <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201703.png"> Customer Dashboard</a>
 - Product Dashboard (Drill-Through) – product performance vs targets, trend analysis
+- <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20202234.png"> Product Dashboard</a>
 - Territory Map Dashboard – geographic sales performance
+- - <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201703.png"> Map Dashboard</a>
 # Features
 - Star-schema data model
 - Drill-through navigation
