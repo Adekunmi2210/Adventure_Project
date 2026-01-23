@@ -20,7 +20,7 @@ It is designed for executive-level reporting with interactive navigation and dri
 
 ## Dashboards Included
 - Executive Dashboard – high-level KPIs, category performance, monthly trends
-  
+- <a href="https://github.com/Adekunmi2210/Adventure_Project/blob/main/Screenshot%202026-01-22%20201634.png">Executive Dashboard</a>
 - Customer Dashboard – customer segmentation, revenue per customer, top customers
 - Product Dashboard (Drill-Through) – product performance vs targets, trend analysis
 - Territory Map Dashboard – geographic sales performance
